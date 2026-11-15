@@ -1,0 +1,13 @@
+{
+  "name": "ListOfBooks API",
+  "description": "Read-only lookups of book series, reading orders and authors from listofbooks.net. A free API key is required.",
+  "categories": [
+    "content"
+  ],
+  "logo": null,
+  "openApiJsonUrl": "https://www.listofbooks.net/openapi.json",
+  "openApiYamlUrl": null,
+  "openApiVersion": "3.1.0",
+  "externalDocsUrl": "https://www.listofbooks.net/developers",
+  "source": "api-provider"
+}
