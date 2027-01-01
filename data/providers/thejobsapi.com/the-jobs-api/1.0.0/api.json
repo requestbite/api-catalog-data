@@ -1,0 +1,14 @@
+{
+  "name": "The Jobs API",
+  "description": "Build job boards and hiring alerts with active postings from employer career sites and applicant tracking systems. Search by title, city and remote status across countries, then read the full description and link to the original posting. Try the US demo without a key before connecting a plan for international searches.",
+  "categories": [
+    "search",
+    "data"
+  ],
+  "logo": "https://thejobsapi.com/logo.png",
+  "openApiJsonUrl": "https://thejobsapi.com/openapi.json",
+  "openApiYamlUrl": null,
+  "openApiVersion": "3.1.0",
+  "externalDocsUrl": "https://thejobsapi.com/docs",
+  "source": "api-provider"
+}
